@@ -3,7 +3,7 @@ Weekly meeting time: Tuesday 4-5:00 pm
 Discussed the backbones of the project
 See the scanned notes. 
 Familiarity with:
-Statistical Arbitrage
+Statistical Arbitrage: Establishing cointegrated relationships of time securities of tradable securities.
 Latency Arbitrage
 Markov Chains
 Cointegration of Time Series
