@@ -12,3 +12,7 @@ Markov Chains
 Cointegration of Time Series
 Neural Networks
 
+09.24.2019Notes: 
+Literature review and topic overview available on Overleaf page
+Will be collecting data/continue reading selected literature for the week
+We will be examining capital flows not only between industries but more generally between asset classes and exchanges if information is available
