@@ -16,3 +16,7 @@ Neural Networks
 Literature review and topic overview available on Overleaf page
 Will be collecting data/continue reading selected literature for the week
 We will be examining capital flows not only between industries but more generally between asset classes and exchanges if information is available
+
+09.30.2019Notes: 
+Collected decades worth of open, close, volume data for major world indices. 
+Still need to find bond trading volumes 
